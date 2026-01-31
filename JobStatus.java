@@ -1,0 +1,1 @@
+public enum JobStatus { PENDING, RUNNING, SUCCESS, FAILED }
